@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" id="pageDescription" content="Conocé esta propiedad de Daver Inmobiliaria en Montevideo.">
+  <meta name="robots" content="noindex,follow">
+  <script>location.replace('property.php' + location.search)</script>
+  <title>Propiedad | Daver Inmobiliaria</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=13">
+  <link rel="stylesheet" href="property.css?v=2">
+  <script type="module" src="property.js?v=3"></script>
+  <script type="module" src="motion.js?v=2"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="/" aria-label="Daver Inmobiliaria, inicio"><img src="assets/logo.png" alt="Daver Inmobiliaria" width="76" height="76"></a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="properties.html">Propiedades</a>
+        <a href="/#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main class="property-page">
+    <div class="property-shell">
+      <a class="back-link" href="properties.html">Volver a propiedades</a>
+      <div id="propertyState" class="property-state" role="status">Cargando propiedad...</div>
+      <article id="propertyContent" hidden></article>
+    </div>
+    <section class="related-properties" id="relatedSection" aria-labelledby="relatedTitle" hidden>
+      <div class="related-inner">
+        <h2 id="relatedTitle" data-reveal>También te podría interesar</h2>
+        <div class="related-grid" id="relatedGrid"></div>
+      </div>
+    </section>
+  </main>
+  <dialog class="gallery-dialog" id="galleryDialog" aria-label="Galería de fotografías">
+    <button class="gallery-close" id="galleryClose" type="button" aria-label="Cerrar galería">×</button>
+    <div class="gallery-view">
+      <img id="galleryImage" src="" alt="">
+      <div class="gallery-controls">
+        <button id="galleryPrev" type="button">Anterior</button>
+        <span id="galleryPosition"></span>
+        <button id="galleryNext" type="button">Siguiente</button>
+      </div>
+    </div>
+  </dialog>
+  <footer class="site-footer"><div><span>© Daver Inmobiliaria</span><span>Montevideo, Uruguay</span></div></footer>
+</body>
+</html>

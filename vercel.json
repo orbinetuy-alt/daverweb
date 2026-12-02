@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/property.php", "destination": "/api/property" },
+    { "source": "/sitemap.php", "destination": "/api/sitemap" }
+  ],
+  "redirects": [
+    { "source": "/property.html", "destination": "/property.php", "permanent": true }
+  ]
+}

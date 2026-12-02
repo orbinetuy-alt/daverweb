@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Encontrá apartamentos, casas, oficinas y terrenos en venta o alquiler en Montevideo. Explorá propiedades y consultá con Daver Inmobiliaria.">
+  <link rel="canonical" href="https://daverinmobiliaria.com/">
+  <title>Inmobiliaria en Montevideo | Venta y alquiler | Daver</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_UY">
+  <meta property="og:site_name" content="Daver Inmobiliaria">
+  <meta property="og:title" content="Daver Inmobiliaria | Propiedades en Montevideo">
+  <meta property="og:description" content="Apartamentos, casas, oficinas y terrenos en venta o alquiler en Montevideo.">
+  <meta property="og:url" content="https://daverinmobiliaria.com/">
+  <meta property="og:image" content="https://daverinmobiliaria.com/assets/montevideo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://daverinmobiliaria.com/#organization","name":"Daver Inmobiliaria","url":"https://daverinmobiliaria.com/","logo":"https://daverinmobiliaria.com/assets/logo.png","telephone":"+59895008218","email":"info@daver.uy","location":{"@type":"Place","name":"Torre de los Caudillos","address":{"@type":"PostalAddress","addressLocality":"Montevideo","addressCountry":"UY"}}}</script>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=13">
+  <script type="module" src="script.js?v=15"></script>
+  <script type="module" src="motion.js?v=2"></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="nav-shell">
+      <a class="brand" href="#inicio" aria-label="Daver Inmobiliaria, inicio"><img src="assets/logo.png" alt="Daver Inmobiliaria" width="76" height="76"></a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="properties.html">Propiedades</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-image" role="img" aria-label="Vista panorámica de la rambla y la ciudad de Montevideo"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <h1 id="heroTitle">Daver <span>Inmobiliaria</span></h1>
+        <form class="search" id="searchForm" action="properties.html" method="get" aria-label="Buscar propiedades">
+          <label class="sr-only" for="operation">Operación</label>
+          <select id="operation" name="operation"><option value="">Venta o alquiler</option><option value="venta">Venta</option><option value="alquiler">Alquiler</option></select>
+          <label class="sr-only" for="type">Tipo de propiedad</label>
+          <select id="type" name="type"><option value="">Tipo de propiedad</option><option value="apartamento">Apartamento</option><option value="casa">Casa</option><option value="oficina">Oficina</option><option value="terreno">Terreno</option></select>
+          <label class="sr-only" for="neighborhood">Barrio</label>
+          <select id="neighborhood" name="neighborhood"><option value="">Todos los barrios</option></select>
+          <button type="submit">Buscar</button>
+        </form>
+      </div>
+    </section>
+    <section class="property-types" aria-labelledby="propertyTypesTitle">
+      <div class="types-inner">
+        <h2 id="propertyTypesTitle" data-reveal>Explora tu tipo de propiedad</h2>
+        <div class="type-grid">
+          <a class="type-card" href="properties.html?type=apartamento" aria-label="Ver apartamentos" data-reveal>
+            <img src="assets/types/apartamento.jpg" alt="" loading="lazy">
+            <span class="type-card-name">Apartamento</span>
+          </a>
+          <a class="type-card" href="properties.html?type=casa" aria-label="Ver casas" data-reveal>
+            <img src="assets/types/casa.jpg" alt="" loading="lazy">
+            <span class="type-card-name">Casa</span>
+          </a>
+          <a class="type-card" href="properties.html?type=oficina" aria-label="Ver oficinas" data-reveal>
+            <img src="assets/types/oficina.jpg" alt="" loading="lazy">
+            <span class="type-card-name">Oficina</span>
+          </a>
+          <a class="type-card" href="properties.html?type=terreno" aria-label="Ver terrenos" data-reveal>
+            <img src="assets/types/terreno.jpg" alt="" loading="lazy">
+            <span class="type-card-name">Terreno</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="featured" id="destacadas" aria-labelledby="featuredTitle" hidden>
+      <div class="featured-inner">
+        <div class="featured-heading" data-reveal>
+          <h2 id="featuredTitle">Propiedades destacadas</h2>
+          <a class="featured-all" href="properties.html">Ver todas las propiedades</a>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+    <section class="contact-section" id="contacto" aria-labelledby="contactTitle">
+      <div class="contact-inner">
+        <div class="contact-intro" data-reveal>
+          <p class="contact-eyebrow">Contacto</p>
+          <h2 id="contactTitle">Hablemos de tu próximo paso.</h2>
+          <p>Estamos para ayudarte a encontrar la propiedad indicada o acompañarte en la venta de la tuya.</p>
+        </div>
+        <div class="contact-info" data-reveal>
+          <div class="contact-row"><span>Teléfono</span><a href="tel:+59895008218">+598 95 008 218</a></div>
+          <div class="contact-row"><span>Email</span><a href="mailto:info@daver.uy">info@daver.uy</a></div>
+          <div class="contact-row"><span>Oficina</span><a href="https://www.google.com/maps/search/?api=1&query=Torre+de+los+Caudillos+Montevideo" target="_blank" rel="noopener noreferrer">Torre de los Caudillos, Montevideo <span aria-hidden="true">↗</span></a></div>
+          <a class="contact-whatsapp" href="https://wa.me/59895008218?text=Hola%2C%20quisiera%20hablar%20con%20Daver%20Inmobiliaria" target="_blank" rel="noopener noreferrer">Escribinos por WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div><span>© Daver Inmobiliaria</span><span>Montevideo, Uruguay</span></div></footer>
+</body>
+</html>
